@@ -1,0 +1,12 @@
+
+venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+.idea/
+test_videos/
+*.mp4
+*.avi
+*.mov
+*.mkv
