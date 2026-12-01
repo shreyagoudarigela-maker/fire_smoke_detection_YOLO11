@@ -722,4 +722,4 @@ Specialization: Artificial Intelligence and Machine Learning
 
 LinkedIn: https://www.linkedin.com/in/shreya-arigela
 
-GitHub: https://github.com/shreyagoudarigela-maker
+GitHub: (https://github.com/shreyagoudarigela-maker/fire_smoke_detection_YOLO11.git)
