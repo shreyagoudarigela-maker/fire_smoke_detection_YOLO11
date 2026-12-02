@@ -23,7 +23,7 @@ Early identification of fire and smoke can help people become aware of potential
 
 The project is developed using Streamlit to provide an interactive application for Fire and Smoke Detection.
 
-**Live Application:** Add your Streamlit Cloud application link here.
+**Live Application:** 
 https://firesmokedetectionyolo11-yolo11.streamlit.app/
 
 
