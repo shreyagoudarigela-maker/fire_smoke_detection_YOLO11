@@ -23,12 +23,9 @@ Early identification of fire and smoke can help people become aware of potential
 
 The project is developed using Streamlit to provide an interactive application for Fire and Smoke Detection.
 
-**GitHub Repository:**  
-(https://firesmokedetectionyolo11-yolo11.streamlit.app/)
-
 **Live Application:** Add your Streamlit Cloud application link here.
+https://firesmokedetectionyolo11-yolo11.streamlit.app/
 
----
 
 ## 🎯 Project Objective
 
@@ -720,6 +717,6 @@ The trained model was integrated into a **Streamlit application**, providing an 
 B.Tech in Computer Science and Engineering  
 Specialization: Artificial Intelligence and Machine Learning
 
-LinkedIn: https://www.linkedin.com/in/shreya-arigela
+LinkedIn: https://lnkd.in/p/drHUs-S8
 
-GitHub: (https://github.com/shreyagoudarigela-maker/fire_smoke_detection_YOLO11.git)
+GitHub: https://github.com/shreyagoudarigela-maker/fire_smoke_detection_YOLO11.git
